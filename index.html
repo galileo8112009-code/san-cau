@@ -121,6 +121,8 @@ nav .logo{gap:8px;font-size:19px;font-weight:500;color:var(--t)}
 @keyframes sheen{0%{background-position:100% 0}60%,100%{background-position:0 0}}
 @keyframes rise{from{transform:translateY(75%);opacity:0}30%{opacity:1}}
 #sea{position:absolute;z-index:3;left:0;bottom:0;width:100%;height:50%;animation:up 1.4s 1.7s var(--ease) both}
+.author{position:absolute;z-index:4;top:68px;left:50%;translate:-50% 0;white-space:nowrap;margin:0;padding:6px 18px;border-radius:99px;background:var(--y);color:#050607;font-size:14px}
+.author b{font-size:19px;font-weight:500;margin-left:4px}
 .hero::after{content:'';position:absolute;z-index:3;inset:auto 0 0;height:16%;background:linear-gradient(transparent,var(--bg))}
 .spot{position:absolute;z-index:4;left:50%;top:60%;width:44px;height:44px;margin:-22px;border-radius:50%;background:#ffffff2e;border:1px solid #ffffff66;backdrop-filter:blur(4px);animation:pop .6s 3.5s var(--ease) both}
 .spot::after{content:'';position:absolute;inset:17px;border-radius:50%;background:#fff}
@@ -304,6 +306,7 @@ footer{background:radial-gradient(#ffffff17 1px,transparent 1.5px) 0 0/26px 26px
 <main>
 <section class="hero" id="top">
  <nav aria-label="Chính"><div><a href="#congnghe">Công nghệ</a><a href="#loidanh">Lối đánh</a></div><a class="logo" href="#top"><svg><use href="#mark"/></svg>Sân Cầu</a><div><a href="#vot">Thông số</a><a href="#bai">Hỏi đáp</a></div></nav>
+ <p class="author">Tác giả <b>Fujin</b></p>
  <h1 class="word serif" data-letters="Nanoflare"></h1>
  <div class="float"><div class="tilt" id="tilt"><img data-r alt="Vợt cầu lông màu vàng, khung đen"><div class="sheen" data-mask></div></div></div>
  <canvas id="sea" aria-hidden="true"></canvas>
